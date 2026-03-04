@@ -1,0 +1,68 @@
+body {
+    font-family: "Karla", sans-serif;
+    background-color: #ecfdf5;
+    margin: 20px;
+}
+
+h3 {
+    color: #6b7280;
+}
+
+span {
+    display: block;
+    color: #10b981;
+}
+
+.generate-btn {
+    background-color: #10b981;
+    color: white;
+    border: none;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+#divider {
+    margin: 20px 0;
+    border: 1px solid #6b7280 ;
+}
+
+#password-btn-one, #password-btn-two {
+    background-color: #273549;
+    width: 200px;
+    height: 30px;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+
+}
+
+#password-btn-one:hover, #password-btn-two:hover {
+    background-color: #3a4f6b
+}
+
+#copy-msg {
+    color: #10b981;
+    font-weight: bold;
+    font-size: 14px;
+    height: 20px;
+}
+
+.length-control {
+    margin: 15px 0px;
+}
+
+.length-control label {
+    color: #6b7280;
+    font-weight: bold;
+}
+
+.length-control input {
+    width: 60px;
+    padding: 5px;
+    border: 1px solid #6b7280;
+    border-radius: 5px;
+    font-size: 14px;
+}
